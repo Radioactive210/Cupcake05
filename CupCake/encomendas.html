@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encomendas - Miwy Cupcake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">
+            <h1>Miwy Cupcake</h1>
+            <p>Sabores que Unem Continentes</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="encomendas.html">Encomendas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Encomendas -->
+    <section class="hero-encomendas">
+        <div class="hero-content">
+            <h2>Faça sua Encomenda</h2>
+            <p>Celebre momentos especiais com nossos sabores únicos</p>
+        </div>
+    </section>
+
+    <!-- Formulário de Encomendas -->
+    <section class="formulario-encomenda">
+        <h2>Formulário de Encomenda</h2>
+        <form class="form-encomenda">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="produto">Produto Desejado:</label>
+                <select id="produto" name="produto" required>
+                    <option value="">Selecione um produto</option>
+                    <option value="cupcake-marracuene">Cupcake Marracuene</option>
+                    <option value="cupcake-maputo">Cupcake Maputo</option>
+                    <option value="bolo-coco">Bolo de Coco</option>
+                    <option value="bolo-mandioca">Bolo de Mandioca</option>
+                    <option value="biscoito-amendoim">Biscoito de Amendoim</option>
+                    <option value="outro">Outro (especificar nas observações)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="quantidade">Quantidade:</label>
+                <input type="number" id="quantidade" name="quantidade" min="1" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="data">Data para Entrega/Retirada:</label>
+                <input type="date" id="data" name="data" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="observacoes">Observações Especiais:</label>
+                <textarea id="observacoes" name="observacoes" rows="4" placeholder="Alergias, decoração especial, mensagem no bolo..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn-encomenda">Enviar Encomenda</button>
+        </form>
+    </section>
+
+    <!-- Nossa Equipa -->
+    <section class="nossa-equipa">
+        <h2>Nossa Equipa</h2>
+        <p>Conheça as pessoas que tornam a Miwy Cupcake especial</p>
+        
+        <div class="equipa-grid">
+            <!-- Espaço 1 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="https://plus.unsplash.com/premium_vector-1698192084751-4d1afa02505a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8MXxzV0RIbFhMLXMtSXx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500" alt="Pessoa">
+                </div>
+                <h3>Armando Micas n°05</h3>
+                <p>Produção</p>
+            </div>
+            
+            <!-- Espaço 2 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="IMG/WhatsApp Image 2025-11-09 at 19.40.03_9640a72e.jpg" alt="Pessoa">
+                </div>
+                <h3>Bibiana Benildo Give n°06</h3>
+                <p>Criatividade</p>
+            </div>
+            
+            <!-- Espaço 3 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="IMG/WhatsApp Image 2025-11-09 at 19.40.04_888be975.jpg" alt="Pessoa">
+                </div>
+                <h3>Charsia Arcênio Moiane n°07</h3>
+                <p>Decoração</p>
+            </div>
+            
+            <!-- Espaço 4 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="IMG/WhatsApp Image 2025-11-10 at 01.02.14_bcdcfba8.jpg" alt="Pessoa">
+                </div>
+                <h3>Felismina Messias Mabutana n°18</h3>
+                <p>Encomendas</p>
+            </div>
+            
+            <!-- Espaço 5 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="IMG/WhatsApp Image 2025-11-09 at 19.40.44_62c68e28.jpg" alt="Pessoa">
+                </div>
+                <h3>Shery Lima Mbaia n°43</h3>
+                <p>Marketing</p>
+            </div>
+            
+            <!-- Espaço 6 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="IMG/WhatsApp Image 2025-11-09 at 19.40.02_872b3fe2.jpg" alt="Pessoa">
+                </div>
+                <h3>Virgínia Isac Mata n°47</h3>
+                <p>Qualidade</p>
+            </div>
+            
+            <!-- Espaço 7 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="IMG/WhatsApp Image 2025-11-09 at 19.40.03_e7721e31.jpg" alt="Pessoa">
+                </div>
+                <h3>Yanna Tonela n°49</h3>
+                <p>Yanna</p>
+            </div>
+            
+            <!-- Espaço 8 para foto e nome -->
+            <div class="membro-equipa">
+                <div class="foto-membro">
+                    <!-- SUA FOTO AQUI -->
+                    <img src="https://plus.unsplash.com/premium_vector-1746416995848-7fb8a141686f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8Mjd8c1dESGxYTC1zLUl8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="Pessoa">
+                </div>
+                <h3>?</h3>
+                <p>?</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informações de Contacto -->
+    <section class="contato-completo">
+        <div class="contato-grid">
+            <div class="contato-item">
+                <h3>📍 Localização</h3>
+                <p>Vila de Marracuene<br>Escola Sagrada Família<br>Moçambique</p>
+            </div>
+            
+            <div class="contato-item">
+                <h3>📞 Contactos</h3>
+                <p>Telefone: 82 008 0028<br>
+                   Email: M.cupcakes@gmail.com<br>
+                   WhatsApp: 82 008 0028</p>
+            </div>
+            
+            <div class="contato-item">
+                <h3>⏰ Horário</h3>
+                <p>Segunda - Sexta: 7h00 - 19h00<br>
+                   Sábado: 8h00 - 16h00<br>
+                   Domingo: Encomendas especiais</p>
+            </div>
+            
+            <div class="contato-item">
+                <h3>🚚 Entrega</h3>
+                <p>Entregamos em Marracuene<br>
+                   Taxa de entrega: 50 MZN<br>
+                   Pedido mínimo: 300 MZN</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="footer-content">
+            <div class="contato-info">
+                <h3>Contacte-nos</h3>
+                <p>📍 Vila de Marracuene, Escola Sagrada Família</p>
+                <p>📞 82 008 0028</p>
+                <p>✉️ M.cupcakes@gmail.com</p>
+            </div>
+            <div class="horario">
+                <h3>Horário</h3>
+                <p>Segunda - Sexta: 7h00 - 19h00</p>
+                <p>Sábado: 8h00 - 16h00</p>
+                <p>Domingo: Encomendas especiais</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Miwy Cupcake - Todos os direitos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>

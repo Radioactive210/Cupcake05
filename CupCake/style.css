@@ -1,0 +1,448 @@
+/* ===== ESTILOS GERAIS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #5C3D2E; /* Marrom cacau */
+    background-color: #FDF6E3; /* Bege claro */
+}
+
+/* ===== PALETA DE CORES AFRICANAS ===== */
+:root {
+    --vermelho: #B22222;    /* Vermelho terracota */
+    --amarelo: #FFD700;     /* Amarelo ouro */
+    --marrom: #8B4513;      /* Marrom cacau */
+    --verde: #2E8B57;       /* Verde floresta */
+    --bege: #FDF6E3;        /* Bege claro */
+    --branco: #FFFFFF;
+    --cinza: #F5F5F5;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    background: linear-gradient(135deg, var(--vermelho), var(--marrom));
+    color: var(--branco);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    font-size: 2rem;
+    margin-bottom: 0.2rem;
+}
+
+.logo p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--amarelo);
+    color: var(--marrom);
+}
+
+/* ===== SEÇÕES HERO ===== */
+.hero, .hero-cardapio, .hero-encomendas {
+    background: linear-gradient(rgba(178, 34, 34, 0.8), rgba(139, 69, 19, 0.8));
+    background-size: cover;
+    background-position: center;
+    color: var(--branco);
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--amarelo);
+    color: var(--marrom);
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--branco);
+    transform: translateY(-2px);
+}
+
+/* ===== SEÇÕES DE CONTEÚDO ===== */
+section {
+    padding: 3rem 2rem;
+}
+
+.sobre, .categoria, .formulario-encomenda, .nossa-equipa, .contato-completo {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    color: var(--vermelho);
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.categoria-titulo {
+    background: linear-gradient(135deg, var(--vermelho), var(--amarelo));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.2rem !important;
+}
+
+/* ===== SOBRE ===== */
+.sobre-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.destaques-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.destaque-item {
+    background: var(--branco);
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--vermelho);
+}
+
+.destaque-item h3 {
+    color: var(--vermelho);
+    margin-bottom: 0.5rem;
+}
+
+/* ===== GRID DO CARDÁPIO ===== */
+.cardapio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.produto-card {
+    background: var(--branco);
+    border-radius: 15px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    border: 2px solid var(--amarelo);
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+}
+
+.produto-imagem {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(45deg, var(--cinza), var(--bege));
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.placeholder-imagem {
+    color: var(--marrom);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.produto-card h3 {
+    color: var(--vermelho);
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.produto-card p {
+    color: var(--marrom);
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.preco {
+    background-color: var(--verde);
+    color: var(--branco);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* ===== ESTILOS PARA IMAGENS ===== */
+.produto-imagem img,
+.foto-membro img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.foto-membro img {
+    border-radius: 50%;
+}
+
+/* ===== GRID DA EQUIPA ===== */
+.equipa-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.membro-equipa {
+    text-align: center;
+    background: var(--branco);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.membro-equipa:hover {
+    transform: translateY(-5px);
+}
+
+.foto-membro {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, var(--vermelho), var(--amarelo));
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 3px solid var(--amarelo);
+}
+
+.placeholder-foto {
+    color: var(--branco);
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.membro-equipa h3 {
+    color: var(--vermelho);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.membro-equipa p {
+    color: var(--marrom);
+    font-size: 0.9rem;
+}
+
+/* ===== FORMULÁRIO ===== */
+.form-encomenda {
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--vermelho);
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--amarelo);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--vermelho);
+}
+
+.btn-encomenda {
+    background: linear-gradient(135deg, var(--vermelho), var(--marrom));
+    color: var(--branco);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.btn-encomenda:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(178, 34, 34, 0.4);
+}
+
+/* ===== GRID DE CONTATO ===== */
+.contato-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.contato-item {
+    background: var(--branco);
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--vermelho);
+}
+
+.contato-item h3 {
+    color: var(--vermelho);
+    margin-bottom: 1rem;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+    background: linear-gradient(135deg, var(--marrom), #5C3D2E);
+    color: var(--branco);
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.contato-info h3, .horario h3 {
+    margin-bottom: 1rem;
+    color: var(--amarelo);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 1024px) {
+    .equipa-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    section {
+        padding: 2rem 1rem;
+    }
+    
+    .cardapio-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .equipa-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .foto-membro {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .equipa-grid {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+    
+    .hero-content h2 {
+        font-size: 1.5rem;
+    }
+    
+    .form-encomenda {
+        padding: 1rem;
+    }
+}
